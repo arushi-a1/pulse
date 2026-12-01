@@ -1,3 +1,4 @@
+[pulse-demo.webm](https://github.com/user-attachments/assets/09b21bb9-1e5f-4e3e-9492-378af3869c73)
 # Pulse
 
 A distributed real-time event processing and analytics platform for high-volume device/sensor telemetry. Built as a portfolio project to demonstrate backend, distributed-systems, and cloud-infrastructure engineering: async processing via SQS, idempotent fault-tolerant workers, cache-aside analytics, independently-scaling ECS services, infrastructure as code, and load-tested performance claims. 
@@ -11,7 +12,7 @@ Devices ──POST /events──► FastAPI ──enqueue──► SQS ──►
 
 ## Demo
 
-<!-- VIDEO: drag docs/screenshots/pulse-demo.webm into this README in GitHub's web editor and replace this line with the link it generates -->
+[Uploading pulse-demo.webm…]()
 
 Live dashboard while 20 simulated devices send telemetry through the API, SQS, and two workers:
 
