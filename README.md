@@ -11,7 +11,7 @@ Devices ──POST /events──► FastAPI ──enqueue──► SQS ──►
 
 ## Demo
 
-[Uploading pulse-demo.webm…]()
+[pulse-demo.webm](https://github.com/user-attachments/assets/8f37f475-4111-49ce-a551-78a30f8018e0)
 
 Live dashboard while 20 simulated devices send telemetry through the API, SQS, and two workers:
 
