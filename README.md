@@ -9,8 +9,21 @@ Devices ──POST /events──► FastAPI ──enqueue──► SQS ──►
                              └──cache-aside──► Redis
 ```
 
+## Demo
+
+<!-- VIDEO: drag docs/screenshots/pulse-demo.webm into this README in GitHub's web editor and replace this line with the link it generates -->
+
+Live dashboard while 20 simulated devices send telemetry through the API, SQS, and two workers:
+
+![Pulse dashboard with live event metrics](docs/screenshots/pulse-dashboard.png)
+
+Per-device rolling metrics and recent events:
+
+![Pulse device detail view](docs/screenshots/pulse-device-detail.png)
+
 ## Table of contents
 
+- [Demo](#demo)
 - [Why this architecture](#why-this-architecture)
 - [Repository layout](#repository-layout)
 - [Quickstart: run it locally](#quickstart-run-it-locally)
