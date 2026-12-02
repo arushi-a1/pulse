@@ -1,0 +1,12 @@
+# Benchmark-only overlay: mounts the sync comparison route
+# (POST /benchmark/sync-events) on the API. That route runs the worker's
+# processing code inline, so the worker package is mounted into the API
+# container here rather than baked into the production API image.
+#
+#   docker compose -f docker-compose.yml -f load-testing/docker-compose.benchmark.yml up -d
+services:
+  api:
+    environment:
+      ENABLE_BENCHMARK_ROUTES: "1"
+    volumes:
+      - ./backend/worker:/app/worker:ro
