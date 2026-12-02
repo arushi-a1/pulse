@@ -50,7 +50,8 @@ services:
       sh -c "
       aws --endpoint-url=http://localstack:4566 sqs create-queue --queue-name pulse-events-dlq &&
       aws --endpoint-url=http://localstack:4566 sqs create-queue --queue-name pulse-events --attributes '{\"RedrivePolicy\":\"{\\\"deadLetterTargetArn\\\":\\\"arn:aws:sqs:us-west-2:000000000000:pulse-events-dlq\\\",\\\"maxReceiveCount\\\":\\\"5\\\"}\"}' &&
-      aws --endpoint-url=http://localstack:4566 s3 mb s3://pulse-raw-events
+      (aws --endpoint-url=http://localstack:4566 s3api head-bucket --bucket pulse-raw-events 2>/dev/null ||
+       aws --endpoint-url=http://localstack:4566 s3 mb s3://pulse-raw-events)
       "
 
   migrate:
